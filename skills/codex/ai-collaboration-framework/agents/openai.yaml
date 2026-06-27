@@ -1,0 +1,5 @@
+# Codex UI metadata. This file name is required by the Codex skill format and does not make the framework OpenAI-only.
+interface:
+  display_name: "AI Collaboration Framework"
+  short_description: "Human-AI knowledge workflow framework"
+  default_prompt: "Use $ai-collaboration-framework to upgrade or accept a knowledge asset with structured AI collaboration."
